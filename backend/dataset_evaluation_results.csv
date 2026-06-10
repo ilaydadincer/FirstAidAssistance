@@ -1,0 +1,43 @@
+input,expected,predicted,correct
+What to do if Cuts?,cuts-grazes,cuts-grazes,True
+How to cure Cuts?,cuts-grazes,cuts-grazes,True
+what to apply on cuts?,cuts-grazes,cuts-grazes,True
+how do you treat abrasions?,cuts-grazes,cuts-grazes,True
+what to do if abrasions?,cuts-grazes,cuts-grazes,True
+How do you treat Sting?,insect-bites-stings,insect-bites-stings,True
+What to do if you get a sting?,insect-bites-stings,insect-bites-stings,True
+How do you treat a sprain?,fractures-sprains-strains,fractures-sprains-strains,True
+what to do if i get a sprain?,fractures-sprains-strains,fractures-sprains-strains,True
+How do you treat a strain?,fractures-sprains-strains,fractures-sprains-strains,True
+what to do if i get a strain?,fractures-sprains-strains,fractures-sprains-strains,True
+How do you treat a mild Fever?,fever,fever,True
+fever,fever,fever,True
+How do you treat Abdonominal Pain?,abdominal-pain,abdominal-pain,True
+How do you treat Choking?,choking,choking,True
+what to do if i get a Choke?,choking,choking,True
+How do you treat a wound?,cuts-grazes,cuts-grazes,True
+what to do if i get a Wound?,cuts-grazes,cuts-grazes,True
+How do you treat a Frost bite?,frostbite,frostbite,True
+How do you treat Heat Exhaustion?,hyperthermia,hyperthermia,True
+How do you treat Heat Stroke?,hyperthermia,hyperthermia,True
+How do you treat a Insect Bite?,insect-bites-stings,insect-bites-stings,True
+what to do if a insect bites me?,insect-bites-stings,insect-bites-stings,True
+How do you treat bleeding?,severe-bleeding,severe-bleeding,True
+what to do if i get a Bleeding?,severe-bleeding,severe-bleeding,True
+How do you treat a chemical burn?,burns,burns,True
+what to do if i get a Chemical Burn?,burns,burns,True
+How do you treat a Poison?,poisoning,poisoning,True
+How to cure Poisoning?,poisoning,poisoning,True
+How do you treat a seizure?,seizure,seizure,True
+what to do if i get a seizure?,seizure,seizure,True
+How do you treat a head Injury?,head-injury,head-injury,True
+what to do if i get a Head Injury?,head-injury,head-injury,True
+How do you treat Faint?,unresponsive-breathing-normally,shock,False
+How to cure Fainting?,unresponsive-breathing-normally,shock,False
+How do you treat a snake bite?,snakebites,snakebites,True
+i got bit by a snake,snakebites,snakebites,True
+How do you treat a dog bite?,mammal-bites,mammal-bites,True
+i got bit by a dog,mammal-bites,mammal-bites,True
+How do you treat a animal bite?,mammal-bites,mammal-bites,True
+How do you treat a Fracture?,fractures-sprains-strains,fractures-sprains-strains,True
+what to do if i get a Fracture?,fractures-sprains-strains,fractures-sprains-strains,True
